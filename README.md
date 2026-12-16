@@ -92,7 +92,7 @@ Link tersebut **sementara** dan berlaku paling lama sekitar 1 minggu.
 ### B. Lokal
 
 ```bash
-git clone https://github.com/<akun>/loan-approval-dashboard.git
+git clone https://github.com/riskymulidan-cloud/loan-approval-dashboard.git
 cd loan-approval-dashboard
 pip install -r requirements.txt
 python app.py
